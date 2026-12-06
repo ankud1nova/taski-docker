@@ -16,7 +16,7 @@ COPY requirements.txt .
 
 # Выполнить в текущей директории команду терминала
 # для установки зависимостей.
-RUN pip install --default-timeout=120 -i https://pypi-mirror.gitverse.ru/simple -r requirements.txt --no-cache-dir
+RUN pip install --default-timeout=120 -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt --no-cache-dir
 
 # Скопировать всё необходимое содержимое 
 # той директории локального компьютера, где сохранён Dockerfile,
