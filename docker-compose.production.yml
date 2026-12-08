@@ -8,9 +8,9 @@ volumes:
 services:
   db:
     image: postgres:13.10
-    env_file: .env
     volumes:
       - pg_data_production:/var/lib/postgresql/data
+    env_file: .env
   backend:
     image: ankud1novat/taski_backend # Качаем с Docker Hub
     env_file: .env
